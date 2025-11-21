@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  h1, h2 {
+    color: #343a40;
+  }
+  
+  button {
+    margin-top: 20px;
+    padding: 10px;
+  }
+  
